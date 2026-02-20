@@ -1,0 +1,25 @@
+{
+  "agent_id": "699825859267270c12d34dda",
+  "agent_name": "Distribution Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "distribution_status": {
+      "type": "string",
+      "description": "Overall distribution status"
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "platform": { "type": "string", "description": "Platform name" },
+          "status": { "type": "string", "description": "sent, failed, or skipped" },
+          "message": { "type": "string", "description": "Status details or error message" }
+        }
+      },
+      "description": "Distribution status per platform"
+    }
+  }
+}

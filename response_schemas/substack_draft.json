@@ -1,0 +1,25 @@
+{
+  "agent_id": "69982566849501fb4267fbe2",
+  "agent_name": "Substack Draft Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "headline": {
+      "type": "string",
+      "description": "Newsletter headline/title"
+    },
+    "article_content": {
+      "type": "string",
+      "description": "Full newsletter article text with markdown formatting"
+    },
+    "word_count": {
+      "type": "number",
+      "description": "Word count of the article"
+    },
+    "subscriber_cta": {
+      "type": "string",
+      "description": "Call-to-action for subscribers"
+    }
+  }
+}

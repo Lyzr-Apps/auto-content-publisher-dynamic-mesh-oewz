@@ -1,0 +1,27 @@
+{
+  "agent_id": "69982565549d879ea245ff48",
+  "agent_name": "Transcription Processor Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "cleaned_transcript": {
+      "type": "string",
+      "description": "The cleaned and structured transcript text"
+    },
+    "key_themes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "3-5 key themes identified in the transcript"
+    },
+    "main_takeaways": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Key takeaways from the transcript"
+    },
+    "summary": {
+      "type": "string",
+      "description": "One-paragraph summary of the transcript"
+    }
+  }
+}

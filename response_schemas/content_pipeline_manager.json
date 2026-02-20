@@ -1,0 +1,64 @@
+{
+  "agent_id": "699825855dc0cb2d89ef874e",
+  "agent_name": "Content Pipeline Manager",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "pipeline_status": {
+      "type": "string",
+      "description": "Overall pipeline status"
+    },
+    "video_name": {
+      "type": "string",
+      "description": "Name of the processed video"
+    },
+    "transcription": {
+      "type": "object",
+      "properties": {
+        "cleaned_transcript": { "type": "string" },
+        "key_themes": { "type": "array", "items": { "type": "string" } },
+        "main_takeaways": { "type": "array", "items": { "type": "string" } },
+        "summary": { "type": "string" }
+      }
+    },
+    "tiktok": {
+      "type": "object",
+      "properties": {
+        "caption": { "type": "string" },
+        "hashtags": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "instagram": {
+      "type": "object",
+      "properties": {
+        "caption": { "type": "string" },
+        "hashtags": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "youtube": {
+      "type": "object",
+      "properties": {
+        "caption": { "type": "string" },
+        "hashtags": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "linkedin": {
+      "type": "object",
+      "properties": {
+        "post_content": { "type": "string" },
+        "cta": { "type": "string" },
+        "character_count": { "type": "number" }
+      }
+    },
+    "substack": {
+      "type": "object",
+      "properties": {
+        "headline": { "type": "string" },
+        "article_content": { "type": "string" },
+        "word_count": { "type": "number" },
+        "subscriber_cta": { "type": "string" }
+      }
+    }
+  }
+}

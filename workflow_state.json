@@ -1,0 +1,35 @@
+{
+  "agents": {
+    "content_pipeline_manager": {
+      "agent_id": "699825855dc0cb2d89ef874e",
+      "type": "manager",
+      "has_schedule": true
+    },
+    "transcription_processor": {
+      "agent_id": "69982565549d879ea245ff48",
+      "type": "sub-agent"
+    },
+    "short_form_caption": {
+      "agent_id": "699825655dc0cb2d89ef8740",
+      "type": "sub-agent"
+    },
+    "linkedin_post": {
+      "agent_id": "699825655dc0cb2d89ef8742",
+      "type": "sub-agent"
+    },
+    "substack_draft": {
+      "agent_id": "69982566849501fb4267fbe2",
+      "type": "sub-agent"
+    },
+    "distribution": {
+      "agent_id": "699825859267270c12d34dda",
+      "type": "independent"
+    }
+  },
+  "schedule": {
+    "schedule_id": "69982590399dfadeac37c7c2",
+    "agent_id": "699825855dc0cb2d89ef874e",
+    "cron_expression": "0 9 * * *",
+    "timezone": "America/New_York"
+  }
+}

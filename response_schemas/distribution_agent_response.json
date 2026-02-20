@@ -1,0 +1,28 @@
+{
+  "agent_name": "Distribution Agent",
+  "agent_id": "699825859267270c12d34dda",
+  "description": "After user approves content, sends each piece to its respective platform (Instagram, TikTok, YouTube, LinkedIn, Substack) via custom integrations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "distribution_status": "string",
+    "platforms": [
+      {
+        "platform": "string",
+        "status": "string",
+        "message": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "distribution_status": "Overall distribution status",
+    "platforms": [
+      {
+        "platform": "Platform name",
+        "status": "sent, failed, or skipped",
+        "message": "Status details or error message"
+      }
+    ]
+  }
+}

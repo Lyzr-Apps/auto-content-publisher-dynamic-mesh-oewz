@@ -1,0 +1,94 @@
+{
+  "agent_name": "Content Pipeline Manager",
+  "agent_id": "699825855dc0cb2d89ef874e",
+  "description": "Orchestrates the full content generation workflow: receives transcript from Google Drive, routes to all sub-agents, and aggregates platform-specific outputs into a unified review package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pipeline_status": "string",
+    "video_name": "string",
+    "transcription": {
+      "cleaned_transcript": "string",
+      "key_themes": [
+        "string"
+      ],
+      "main_takeaways": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "tiktok": {
+      "caption": "string",
+      "hashtags": [
+        "string"
+      ]
+    },
+    "instagram": {
+      "caption": "string",
+      "hashtags": [
+        "string"
+      ]
+    },
+    "youtube": {
+      "caption": "string",
+      "hashtags": [
+        "string"
+      ]
+    },
+    "linkedin": {
+      "post_content": "string",
+      "cta": "string",
+      "character_count": "number"
+    },
+    "substack": {
+      "headline": "string",
+      "article_content": "string",
+      "word_count": "number",
+      "subscriber_cta": "string"
+    }
+  },
+  "example_response": {
+    "pipeline_status": "Overall pipeline status",
+    "video_name": "Name of the processed video",
+    "transcription": {
+      "cleaned_transcript": "sample string",
+      "key_themes": [
+        "sample string"
+      ],
+      "main_takeaways": [
+        "sample string"
+      ],
+      "summary": "sample string"
+    },
+    "tiktok": {
+      "caption": "sample string",
+      "hashtags": [
+        "sample string"
+      ]
+    },
+    "instagram": {
+      "caption": "sample string",
+      "hashtags": [
+        "sample string"
+      ]
+    },
+    "youtube": {
+      "caption": "sample string",
+      "hashtags": [
+        "sample string"
+      ]
+    },
+    "linkedin": {
+      "post_content": "sample string",
+      "cta": "sample string",
+      "character_count": 0
+    },
+    "substack": {
+      "headline": "sample string",
+      "article_content": "sample string",
+      "word_count": 0,
+      "subscriber_cta": "sample string"
+    }
+  }
+}

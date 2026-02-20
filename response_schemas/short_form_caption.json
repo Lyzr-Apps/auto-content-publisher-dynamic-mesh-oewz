@@ -1,0 +1,30 @@
+{
+  "agent_id": "699825655dc0cb2d89ef8740",
+  "agent_name": "Short-Form Caption Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "tiktok": {
+      "type": "object",
+      "properties": {
+        "caption": { "type": "string", "description": "TikTok caption text" },
+        "hashtags": { "type": "array", "items": { "type": "string" }, "description": "5 TikTok hashtags" }
+      }
+    },
+    "instagram": {
+      "type": "object",
+      "properties": {
+        "caption": { "type": "string", "description": "Instagram caption text" },
+        "hashtags": { "type": "array", "items": { "type": "string" }, "description": "5 Instagram hashtags" }
+      }
+    },
+    "youtube": {
+      "type": "object",
+      "properties": {
+        "caption": { "type": "string", "description": "YouTube description text" },
+        "hashtags": { "type": "array", "items": { "type": "string" }, "description": "5 YouTube hashtags" }
+      }
+    }
+  }
+}
